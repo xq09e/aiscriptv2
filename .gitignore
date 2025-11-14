@@ -1,0 +1,5 @@
+# Roblox/Lua specific files to ignore
+/temp/
+*.luac
+*.log
+!local_settings.json
